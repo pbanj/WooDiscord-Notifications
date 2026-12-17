@@ -22,3 +22,8 @@ Designed to keep you instantly updated on store activity without cluttering your
 5. Navigate to the new settings page in your WordPress admin dashboard, paste your Webhook URL/s into the configuration fields, and save.
 
 <img width="1718" height="1470" alt="image" src="https://github.com/user-attachments/assets/c6805e7e-7a05-416c-aa26-a1dff9314722" />
+
+
+
+# Changelog:  
+12/16/2026: Updated using Gemini 4 neon with high thinking.
